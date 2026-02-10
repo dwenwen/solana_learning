@@ -1,0 +1,14 @@
+/Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/deps/libserde-67acc010e339ebf0.rmeta: /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/build/serde-4582db21cf6b3e16/out/private.rs
+
+/Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/deps/libserde-67acc010e339ebf0.rlib: /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/build/serde-4582db21cf6b3e16/out/private.rs
+
+/Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/deps/serde-67acc010e339ebf0.d: /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs /Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs /Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/build/serde-4582db21cf6b3e16/out/private.rs
+
+/Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/lib.rs:
+/Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/integer128.rs:
+/Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/mod.rs:
+/Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/de.rs:
+/Users/dww/.cargo/registry/src/index.crates.io-6f17d22bba15001f/serde-1.0.228/src/private/ser.rs:
+/Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/build/serde-4582db21cf6b3e16/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/dww/Desktop/tmp/solana_learning/pxsol/target/sbpf-solana-solana/release/build/serde-4582db21cf6b3e16/out

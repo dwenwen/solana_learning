@@ -1,0 +1,54 @@
+# Blueshift Anchor Escrow - Anchor配置文件
+#
+# 该文件定义了Anchor项目的配置，包括工具链、程序ID、网络设置等。
+# 支持多环境配置（localnet、devnet、mainnet）。
+
+[toolchain]
+# 包管理器配置
+# 使用yarn作为包管理器，提供更快的依赖解析和安装
+package_manager = "yarn"
+
+[features]
+# 依赖解析特性
+# 启用更严格的依赖解析，确保版本兼容性
+resolution = true
+
+# 代码检查跳过
+# false表示启用代码检查，确保代码质量
+skip-lint = false
+
+[programs.localnet]
+# 本地网络程序ID配置
+# 按照要求设置为指定的222...222，用于开发和测试
+# 注意：这是跳过了ID检查的打包版本
+blueshift_anchor_escrow = "22222222222222222222222222222222222222222222"
+
+[registry]
+# Anchor注册表URL
+# 用于发布和获取Anchor包信息
+# 默认使用官方Anchor注册表
+url = "https://api.apr.dev"
+
+[provider]
+# Solana集群配置
+# localnet: 本地开发网络，用于开发和测试
+cluster = "localnet"
+
+# 钱包配置
+# 使用默认的Solana钱包路径
+# 注意：确保钱包已正确配置并包含足够的SOL用于交易
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+# 测试脚本配置
+# 使用ts-mocha运行TypeScript测试文件
+# 参数说明：
+# -p ./tsconfig.json: 使用项目TypeScript配置
+# -t 1000000: 设置超时时间为1000秒，确保长时间测试不中断
+# "tests/**/*.ts": 匹配tests目录下所有TypeScript测试文件
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 \"tests/**/*.ts\""
+
+[hooks]
+# 钩子配置
+# 当前为空，可添加构建前/后的自定义脚本
+# 例如：pre-build、post-build等生命周期钩子

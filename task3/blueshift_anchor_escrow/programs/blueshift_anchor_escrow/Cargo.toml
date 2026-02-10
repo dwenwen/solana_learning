@@ -1,0 +1,91 @@
+cargo-features = ["edition2024"]
+
+# Blueshift Anchor Escrow - Cargo.toml配置文件
+#
+# 该文件定义了项目的元数据、依赖关系和构建配置。
+# 基于Anchor框架的Solana智能合约项目，实现了安全的代币交换托管功能。
+
+[package]
+# 项目名称 - 用于标识和引用
+name = "blueshift_anchor_escrow"
+
+# 版本号 - 遵循语义化版本控制
+version = "0.1.0"
+
+# 项目描述 - 简要说明项目功能
+description = "基于Anchor框架的Solana代币交换托管程序，提供安全的去中心化交易功能"
+
+# Rust版本 - 使用2021版语法和特性
+edition = "2021"
+
+[lib]
+# 库类型配置
+# cdylib: 用于生成动态链接库（.so文件），Solana程序需要
+# lib: 用于生成静态库，支持本地测试和开发
+crate-type = ["cdylib", "lib"]
+
+# 库名称 - 与包名保持一致
+name = "blueshift_anchor_escrow"
+
+[features]
+# 默认特性集 - 当前为空，保持基础功能
+default = []
+
+# CPI（跨程序调用）特性
+# 启用此特性时，程序可以被其他程序调用
+# 同时禁用入口点，因为作为库被调用
+cpi = ["no-entrypoint"]
+
+# 禁用入口点特性
+# 用于将程序作为库使用，而不是独立的可执行程序
+no-entrypoint = []
+
+# 禁用IDL（接口描述语言）生成
+# 用于不需要IDL的场景，减少构建时间
+no-idl = []
+
+# 禁用指令名称日志记录
+# 用于减少日志输出，提高性能
+no-log-ix-name = []
+
+# IDL构建特性
+# 启用Anchor的IDL生成功能，便于客户端集成
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+# Anchor调试特性
+# 启用额外的调试信息和断言，用于开发阶段
+anchor-debug = []
+
+# 自定义堆分配器
+# 用于优化内存使用，高级特性
+custom-heap = []
+
+# 自定义恐慌处理
+# 用于自定义错误处理逻辑，高级特性
+custom-panic = []
+
+
+[dependencies]
+# Anchor语言框架 - 核心依赖
+# 版本：0.32.1，提供Solana智能合约开发基础功能
+# 特性：init-if-needed - 支持条件初始化，提高gas效率
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+
+# Anchor SPL库 - 代币相关功能
+# 版本：0.32.1，提供SPL-Token程序交互功能
+# 用途：处理代币转账、账户创建、铸造管理等操作
+anchor-spl = "0.32.1"
+
+
+[lints.rust]
+# Rust编译器警告配置
+# 
+# unexpected_cfgs: 检查意外的条件编译配置
+# 级别：warn - 将意外配置视为警告而非错误
+# 检查目标：solana - 确保solana目标平台的配置正确
+# 
+# 用途：
+# 1. 捕获配置错误，提高代码质量
+# 2. 确保跨平台兼容性
+# 3. 避免运行时意外行为
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
