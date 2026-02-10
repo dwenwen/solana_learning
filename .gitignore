@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+target/
+Cargo.lock
